@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مركز لارا الطبي | رعاية متكاملة في الخرطوم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green: #0b7a74;
+      --green-dark: #075e5a;
+      --mint: #eaf7f5;
+      --gold: #c19a5b;
+      --ink: #17343a;
+      --muted: #65777c;
+      --line: #dfeaec;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Tajawal", Arial, sans-serif;
+      color: var(--ink);
+      background: #f7fbfa;
+      line-height: 1.8;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1180px; margin: auto; padding-inline: 20px; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(255,255,255,.96);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { display: flex; align-items: center; gap: 10px; color: var(--green-dark); font-weight: 800; font-size: 20px; }
+    .brand-mark { width: 44px; height: 44px; border-radius: 14px; background: linear-gradient(135deg, var(--green), #23a89e); color: white; display: grid; place-items: center; font-size: 27px; }
+    nav { display: flex; gap: 22px; color: var(--muted); font-weight: 600; }
+    nav a:hover { color: var(--green); }
+    .top-actions { display: flex; gap: 8px; align-items: center; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 12px; padding: 10px 22px; border: 1px solid transparent; font-weight: 800; transition: .18s ease; cursor: pointer; }
+    .btn-primary { background: var(--green); color: white; box-shadow: 0 10px 25px rgba(11,122,116,.16); }
+    .btn-primary:hover { background: var(--green-dark); transform: translateY(-2px); }
+    .btn-outline { border-color: var(--green); color: var(--green); background: white; }
+    .hero { background: linear-gradient(135deg, #f1faf8 0%, #fbfcfa 68%, #f8f3e9 100%); border-bottom: 1px solid var(--line); }
+    .hero-grid { min-height: 560px; display: grid; grid-template-columns: .92fr 1.08fr; align-items: center; gap: 42px; padding-block: 48px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--green-dark); background: white; border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; font-weight: 800; font-size: 14px; }
+    .eyebrow:before { content:""; width:8px;height:8px;border-radius:50%;background:var(--gold); }
+    h1 { margin: 18px 0 14px; font-size: clamp(38px, 5vw, 62px); line-height: 1.16; letter-spacing: -1.5px; }
+    h1 span { color: var(--green); }
+    .hero-copy { max-width: 580px; color: var(--muted); font-size: 19px; margin: 0 0 28px; }
+    .hero-buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+    .hero-image { height: 490px; position: relative; }
+    .hero-image:before { content:""; position:absolute; inset:25px -14px -14px 35px; border-radius: 28px; background: #d5eee9; transform: rotate(2deg); }
+    .hero-image img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; border-radius:28px; box-shadow:0 24px 50px rgba(24,75,72,.16); border:8px solid white; }
+    .image-label { position:absolute; right:22px; bottom:-18px; background:white; border:1px solid var(--line); border-radius:16px; padding:12px 16px; box-shadow:0 10px 24px rgba(20,69,65,.10); font-weight:800; }
+    section { padding: 74px 20px; }
+    section .wrap { padding-inline: 0; }
+    .section-head { max-width: 680px; margin-bottom: 28px; }
+    .kicker { color: var(--gold); font-weight:800; font-size:14px; }
+    h2 { margin: 5px 0 10px; font-size: 36px; line-height:1.35; }
+    .section-head p { margin:0;color:var(--muted);font-size:17px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .card { background:white; border:1px solid var(--line); border-radius:20px; padding:24px; box-shadow:0 10px 26px rgba(21,78,72,.06); }
+    .card:hover { border-color:#bfd9d5; transform:translateY(-3px); transition:.2s; }
+    .icon { width:52px;height:52px;border-radius:16px;background:var(--mint);display:grid;place-items:center;font-size:24px;margin-bottom:12px; }
+    .card h3 { margin: 6px 0 4px; font-size:20px; }
+    .card p { margin:0;color:var(--muted); }
+    .feature { background:var(--mint); }
+    .feature-grid { display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center; }
+    .feature-copy { padding:20px; }
+    .feature-copy p { color:var(--muted); font-size:18px; }
+    .feature img { width:100%;height:360px;object-fit:cover;border-radius:22px; }
+    .chips { display:flex; flex-wrap:wrap; gap:10px; list-style:none;padding:0;margin:20px 0 0; }
+    .chips li { background:white;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:700;color:var(--green-dark); }
+    .book { background:var(--green-dark); color:white; }
+    .book-grid { display:grid;grid-template-columns:.8fr 1.2fr;gap:38px;align-items:start; }
+    .book .section-head p { color:#d9e9e7; }
+    form { background:white;border-radius:22px;padding:22px;display:grid;gap:12px;color:var(--ink); }
+    input,select,textarea { width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 14px;font:inherit;background:#fbfdfc;color:var(--ink); }
+    footer { background:#092f31;color:#d8e8e6;text-align:center;padding:28px 20px; }
+    .phone-float { display:none; }
+    @media(max-width:900px) {
+      nav { display:none; }
+      .hero-grid { grid-template-columns:1fr; min-height:auto; }
+      .hero-image { height:410px; }
+      .grid { grid-template-columns:repeat(2,1fr); }
+      .feature-grid,.book-grid { grid-template-columns:1fr; }
+      .feature img { height:300px; }
+    }
+    @media(max-width:620px) {
+      .nav { min-height:64px; }
+      .brand { font-size:16px; }
+      .brand-mark { width:38px;height:38px; }
+      .top-actions .btn-outline { display:none; }
+      .hero-grid { padding-block:30px 54px; }
+      h1 { font-size:38px; }
+      .hero-copy { font-size:17px; }
+      .hero-image { height:300px; }
+      .hero-image:before { inset:12px -6px -8px 18px; }
+      .image-label { font-size:13px;right:12px; }
+      section { padding:52px 16px; }
+      h2 { font-size:29px; }
+      .grid { grid-template-columns:1fr; }
+      .feature img { height:230px; }
+      .phone-float { display:block;position:fixed;z-index:30;bottom:12px;left:12px;right:12px; }
+      .phone-float .btn { width:100%; }
+      footer { padding-bottom:82px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#"><span class="brand-mark">✚</span><span>مركز لارا الطبي</span></a>
+      <nav aria-label="القائمة الرئيسية">
+        <a href="#services">الخدمات</a>
+        <a href="#dental">الأسنان</a>
+        <a href="#lab">المختبر</a>
+        <a href="#about">عن المركز</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+      <div class="top-actions">
+        <a class="btn btn-outline" href="tel:0111532105">0111532105</a>
+        <a class="btn btn-primary" href="#book">احجز موعدًا</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">الخرطوم – الأزهري – مربع 24</div>
+          <h1>رعاية طبية <span>متكاملة</span><br>تحت سقف واحد</h1>
+          <p class="hero-copy">نقدّم لك ولعائلتك خدمات طبية متخصصة، بإشراف فريق من الأطباء وفي بيئة حديثة تهتم بالراحة والخصوصية.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#book">احجز موعدك</a>
+            <a class="btn btn-outline" href="#services">استكشف الخدمات</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="assets/clinic-hero.svg" alt="واجهة مركز لارا الطبي">
+          <div class="image-label">🏥 7 تخصصات وخدمات متكاملة</div>
+        </div>
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">خدماتنا الطبية</div>
+          <h2>تخصصات شاملة لرعاية أسرتك</h2>
+          <p>نحن نوفّر التشخيص والمتابعة والعلاج في مكان واحد، لتكون زيارتك أسهل وأسرع وأكثر راحة.</p>
+        </div>
+        <div class="grid">
+          <article class="card"><div class="icon">🤰</div><h3>النساء والتوليد</h3><p>متابعة دقيقة للحمل والولادة والاستشارات والكشف النسائي.</p></article>
+          <article class="card"><div class="icon">🦷</div><h3>طب الأسنان</h3><p>فحص وعلاج الأسنان واللثة والحشوات والجذور والتعويضات وتبييض الابتسامة.</p></article>
+          <article class="card"><div class="icon">👁️</div><h3>طب العيون</h3><p>قياس النظر وفحص العين وتشخيص الحالات ومتابعتها باحترافية.</p></article>
+          <article class="card"><div class="icon">🩺</div><h3>الطبيب العمومي</h3><p>كشف شامل للحالات الشائعة والمتابعة الدورية والإحالة للتخصص المناسب.</p></article>
+          <article class="card"><div class="icon">🧠</div><h3>الصحة النفسية</h3><p>جلسات سرية وتقييم وتأهيل نفسي ضمن بيئة هادئة تحترم خصوصيتك.</p></article>
+          <article class="card"><div class="icon">🧪</div><h3>المختبر والصيدلية</h3><p>فحوصات مخبرية موثوقة وصرف الأدوية والمستلزمات الطبية داخل المركز.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="dental" class="feature">
+      <div class="wrap feature-grid">
+        <div class="feature-copy">
+          <div class="kicker">قسم الأسنان</div>
+          <h2>ابتسامة صحية، بثقة وراحة</h2>
+          <p>نوفر علاجًا متكاملًا للأسنان واللثة بالتقنيات الحديثة والتعقيم الدقيق، بإشراف د. هدى المنزول.</p>
+          <ul class="chips"><li>تنظيف وتلميع</li><li>حشوات تجميلية</li><li>علاج الجذور</li><li>تركيبات ثابتة ومتحركة</li><li>تبييض الأسنان</li></ul>
+        </div>
+        <img src="assets/dental-clinic.svg" alt="عيادة أسنان حديثة">
+      </div>
+    </section>
+
+    <section id="lab">
+      <div class="wrap feature-grid">
+        <img src="assets/medical-lab.svg" alt="مختبر طبي">
+        <div class="feature-copy">
+          <div class="kicker">المختبر الطبي</div>
+          <h2>نتائج دقيقة تدعم قرارك الصحي</h2>
+          <p>فحوصات الدم والهرمونات والكبد والكلى والسكري والفيتامينات، بإشراف اختصاصية مختبرات محترفة وبإجراءات جودة موثوقة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">لماذا مركز لارا؟</div>
+          <h2>رعاية إنسانية وتجهيزات حديثة</h2>
+        </div>
+        <div class="grid">
+          <article class="card"><h3>تخصصات متكاملة</h3><p>خدمات متعددة تحت سقف واحد لتقليل التنقل وتوفير الوقت.</p></article>
+          <article class="card"><h3>خصوصية واحترام</h3><p>بيئة هادئة وسرية تامة للمعلومات الطبية والجلسات الاستشارية.</p></article>
+          <article class="card"><h3>موقع يسهل الوصول إليه</h3><p>الخرطوم – الأزهري – مربع 24، بالقرب من خدمات الحي الأساسية.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="book">
+      <div class="wrap book-grid">
+        <div class="section-head">
+          <div class="kicker" style="color:#bfe8e3">الحجز والاستفسار</div>
+          <h2>احجز موعدك بسهولة</h2>
+          <p>أرسل بياناتك وسنتواصل معك لتأكيد الموعد المناسب. للمساعدة الفورية يمكنك الاتصال مباشرة على الرقم 0111532105.</p>
+        </div>
+        <form id="booking">
+          <input required name="name" placeholder="الاسم الكامل" autocomplete="name">
+          <input required name="phone" placeholder="رقم الهاتف" autocomplete="tel" inputmode="tel">
+          <select name="service" aria-label="اختر التخصص">
+            <option>النساء والتوليد</option><option>طب الأسنان</option><option>العيون</option><option>الطب العام</option><option>الصحة النفسية</option><option>المختبر</option>
+          </select>
+          <textarea name="notes" rows="4" placeholder="ملاحظات إضافية (اختياري)"></textarea>
+          <button class="btn btn-primary" type="submit">إرسال طلب الحجز عبر واتساب</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">تواصل معنا</div>
+          <h2>نحن بانتظار زيارتك</h2>
+        </div>
+        <div class="grid">
+          <article class="card"><h3>العنوان</h3><p>الخرطوم – الأزهري – مربع 24</p></article>
+          <article class="card"><h3>الهاتف</h3><p><a href="tel:0111532105" dir="ltr">0111532105</a></p></article>
+          <article class="card"><h3>ساعات العمل</h3><p>جميع أيام الأسبوع<br>من 8 صباحًا إلى 10 مساءً</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© مركز لارا الطبي – الخرطوم. المعلومات المعروضة للتعريف ولا تغني عن استشارة الطبيب.</footer>
+  <div class="phone-float"><a class="btn btn-primary" href="tel:0111532105">📞 اتصل بالمركز الآن</a></div>
+  <script>
+    document.getElementById("booking").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const data = new FormData(e.currentTarget);
+      const text = [
+        "طلب موعد – مركز لارا الطبي",
+        "الاسم: " + data.get("name"),
+        "الهاتف: " + data.get("phone"),
+        "التخصص: " + data.get("service"),
+        "ملاحظات: " + (data.get("notes") || "لا يوجد")
+      ].join("\n");
+      window.open("https://wa.me/966566232106?text=" + encodeURIComponent(text), "_blank");
+    });
+  </script>
+</body>
+</html>
