@@ -74,6 +74,12 @@
     .feature-copy { padding:20px; }
     .feature-copy p { color:var(--muted); font-size:18px; }
     .feature img { width:100%;height:360px;object-fit:cover;border-radius:22px;border:1px solid rgba(11,122,116,.10);box-shadow:0 14px 34px rgba(21,78,72,.10); }
+    .gallery { background:#f7fbfa; }
+    .gallery-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:18px; }
+    .gallery-card { margin:0;overflow:hidden;background:white;border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 26px rgba(21,78,72,.06); }
+    .gallery-card img { width:100%;height:250px;object-fit:cover;display:block;transition:.25s ease; }
+    .gallery-card:hover img { transform:scale(1.025); }
+    .gallery-card figcaption { padding:14px 16px;font-weight:800;color:var(--green-dark); }
     .chips { display:flex; flex-wrap:wrap; gap:10px; list-style:none;padding:0;margin:20px 0 0; }
     .chips li { background:white;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:700;color:var(--green-dark); }
     .book { background:var(--green-dark); color:white; }
@@ -88,6 +94,7 @@
       .hero-grid { grid-template-columns:1fr; min-height:auto; }
       .hero-image { height:410px; }
       .grid { grid-template-columns:repeat(2,1fr); }
+      .gallery-grid { grid-template-columns:repeat(2,1fr); }
       .feature-grid,.book-grid { grid-template-columns:1fr; }
       .feature img { height:300px; }
     }
@@ -105,6 +112,8 @@
       section { padding:52px 16px; }
       h2 { font-size:29px; }
       .grid { grid-template-columns:1fr; }
+      .gallery-grid { grid-template-columns:1fr; }
+      .gallery-card img { height:230px; }
       .feature img { height:230px; }
       .phone-float { display:block;position:fixed;z-index:30;bottom:12px;left:12px;right:12px; }
       .phone-float .btn { width:100%; }
@@ -146,7 +155,7 @@
           </div>
         </div>
         <div class="hero-image">
-          <img src="assets/clinic-hero.svg" alt="واجهة مركز لارا الطبي">
+          <img src="assets/photos/clinic-facade.jpg" alt="واجهة مركز لارا الطبي">
           <div class="image-label">🏥 7 تخصصات وخدمات متكاملة</div>
         </div>
       </div>
@@ -154,7 +163,7 @@
 
     <section id="reception" class="feature">
       <div class="wrap feature-grid">
-        <img src="assets/reception.svg" alt="مركز استقبال مركز لارا الطبي">
+        <img src="assets/photos/reception.jpg" alt="مركز استقبال مركز لارا الطبي">
         <div class="feature-copy">
           <div class="kicker">مركز الاستقبال</div>
           <h2>استقبال ترحيبي وحجز منظّم</h2>
@@ -190,13 +199,13 @@
           <p>نوفر علاجًا متكاملًا للأسنان واللثة بالتقنيات الحديثة والتعقيم الدقيق، بإشراف د. هدى المنزول.</p>
           <ul class="chips"><li>تنظيف وتلميع</li><li>حشوات تجميلية</li><li>علاج الجذور</li><li>تركيبات ثابتة ومتحركة</li><li>تبييض الأسنان</li></ul>
         </div>
-        <img src="assets/dental-clinic.svg" alt="عيادة أسنان حديثة">
+        <img src="assets/photos/dental-clinic.jpg" alt="عيادة أسنان حديثة">
       </div>
     </section>
 
     <section id="lab">
       <div class="wrap feature-grid">
-        <img src="assets/medical-lab.svg" alt="مختبر طبي">
+        <img src="assets/photos/medical-lab.jpg" alt="مختبر طبي">
         <div class="feature-copy">
           <div class="kicker">المختبر الطبي</div>
           <h2>نتائج دقيقة تدعم قرارك الصحي</h2>
@@ -213,18 +222,36 @@
           <p>توفّر الصيدلية داخل المركز الأدوية والوصفات والمستلزمات الطبية مع إرشادات واضحة للاستخدام والتخزين.</p>
           <ul class="chips"><li>صرف الوصفات</li><li>مستلزمات طبية</li><li>إرشاد دوائي</li><li>خدمة راقية</li></ul>
         </div>
-        <img src="assets/pharmacy.svg" alt="صيدلية مركز لارا الطبي">
+        <img src="assets/photos/clinic-room.jpg" alt="غرفة فحص وإرشاد ضمن مركز لارا الطبي">
       </div>
     </section>
 
     <section id="psychology">
       <div class="wrap feature-grid">
-        <img src="assets/psychology.svg" alt="قسم الصحة النفسية والاستشارات">
+        <img src="assets/photos/psychology.jpg" alt="قسم الصحة النفسية والاستشارات">
         <div class="feature-copy">
           <div class="kicker">الصحة النفسية</div>
           <h2>مساحة آمنة للاستشارة والدعم</h2>
           <p>جلسات سرية ومهنية لتقييم الحالة النفسية وتقديم الدعم والخطط العلاجية المناسبة في بيئة هادئة تحترم خصوصيتك.</p>
           <ul class="chips"><li>استشارات سرية</li><li>تقييم نفسي</li><li>متابعة دورية</li><li>دعم الأسرة</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">جولة داخل المركز</div>
+          <h2>بيئة طبية عصرية وراحتك أولًا</h2>
+          <p>صور حقيقية لواجهات المركز والأقسام وغرف الاستقبال والفحص المخصصة للرعاية المتكاملة.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card"><img src="assets/photos/clinic-facade.jpg" alt="واجهة مركز لارا الطبي"><figcaption>واجهة المركز</figcaption></figure>
+          <figure class="gallery-card"><img src="assets/photos/reception.jpg" alt="منطقة الاستقبال"><figcaption>الاستقبال</figcaption></figure>
+          <figure class="gallery-card"><img src="assets/photos/dental-clinic.jpg" alt="غرفة العيون والأسنان"><figcaption>غرف الفحص والتشخيص</figcaption></figure>
+          <figure class="gallery-card"><img src="assets/photos/medical-lab.jpg" alt="المختبر الطبي"><figcaption>المختبر الطبي</figcaption></figure>
+          <figure class="gallery-card"><img src="assets/photos/clinic-room.jpg" alt="غرفة الاستشارات والفحص"><figcaption>غرف الاستشارات والفحص</figcaption></figure>
+          <figure class="gallery-card"><img src="assets/photos/psychology.jpg" alt="غرفة الخدمات النفسية"><figcaption>الصحة النفسية والاستشارات</figcaption></figure>
         </div>
       </div>
     </section>
